@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>香港智能雲端兼職平台</title>
+    <style>
+        body { background-color: #f0f2f5; font-family: sans-serif; margin: 0; padding: 0; }
+        .nav { background-color: #1877f2; color: white; padding: 15px; font-weight: bold; }
+        .dashboard { max-width: 500px; margin: 20px auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .balance-box { background: linear-gradient(135deg, #1877f2, #0056b3); color: white; padding: 20px; border-radius: 6px; text-align: center; margin-bottom: 20px; }
+        .num { font-size: 2.2rem; font-weight: bold; margin: 10px 0; }
+        .task-list { background: #f9f9f9; padding: 15px; border-radius: 6px; border-left: 4px solid #1877f2; }
+        .btn { background-color: #42b72a; color: white; border: none; padding: 12px; width: 100%; font-size: 1.1rem; font-weight: bold; border-radius: 6px; cursor: pointer; margin-top: 15px; }
+    </style>
+</head>
+<body>
+
+    <div class="nav">工作控制台 (模擬演练)</div>
+
+    <div class="dashboard">
+        <h3>👋 歡迎回來，兼職團員 Rene</h3>
+        
+        <div class="balance-box">
+            <div>目前帳戶可用餘額 (已賺取佣金)</div>
+            <div class="num">$3,450.00 HKD</div>
+            <div style="font-size: 0.85rem;">🏆 今日已完成任務：5 / 5 (額度已滿)</div>
+        </div>
+
+        <div class="task-list">
+            <h4>📌 任務簡報：</h4>
+            <p style="font-size: 0.9rem; color: #555;">您今日已成功為 5 個指定的電商商品進行「點讚與衝銷量」任務。商家佣金已全數發放至您的平台餘額。</p>
+        </div>
+
+        <button id="withdrawBtn" class="btn">立即提現到我的銀行卡/信用卡 ➡️</button>
+    </div>
+
+    <script>
+        document.getElementById("withdrawBtn").addEventListener("click", function() {
+            window.location.href = "job-withdraw.html";
+        });
+    </script>
+</body>
+</html>
